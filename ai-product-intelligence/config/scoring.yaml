@@ -1,0 +1,26 @@
+# Váhy složek skóre (nemusí dávat součet 1 – normalizují se).
+version: "1.0"
+weights:
+  trend: 0.20         # síla trendových signálů
+  demand: 0.20        # poptávka (hledanost / odhad prodejů)
+  competition: 0.15   # méně konkurence = lepší
+  margin: 0.25        # odhad čisté marže
+  customer: 0.10      # spokojenost zákazníků u existujících produktů
+  risk: 0.10          # regulace, křehkost, sezónnost (méně = lepší)
+
+# Hranice pro normalizaci na 0–1
+normalization:
+  demand_monthly_searches: {low: 500, high: 50000}     # log škála
+  competitor_count: {best: 5, worst: 200}              # log škála, obráceně
+  net_margin_pct: {low: 0.0, high: 0.40}
+  avg_rating: {low: 3.0, high: 4.8}
+
+# Váha jistoty podle stavu ověření údaje
+verification_confidence:
+  verified: 1.0
+  unverified: 0.6
+  estimate: 0.7
+  demo: 0.3
+
+# Produkty pod touto jistotou se v reportu označí jako "nedostatek dat"
+min_confidence_for_recommendation: 0.5

@@ -28,3 +28,9 @@ Shared pieces:
 - The branch name `my-first-branch`, the file `PROFILE.md` at the repo root, and the PR title "Add my first file" are hard-coded expectations of the workflows. Pushing other branches/files does not advance the exercise.
 - Pushing to `main` re-triggers Step 0 (`0-start-exercise.yml`).
 - Edits to step content belong in `.github/steps/`; edits to progression logic belong in `.github/workflows/`.
+
+## Subproject: `ai-product-intelligence/`
+
+A separate Python project (AI Product Intelligence MVP) lives in `ai-product-intelligence/` and is
+unrelated to the exercise workflows. It has its own `CLAUDE.md` with commands and invariants; work
+from that directory when touching it.

@@ -1,0 +1,55 @@
+# ============================================================================
+#  DEMO DATA – SMYŠLENÁ. Ceny, náklady, hledanost, konkurence ani hodnocení
+#  NEJSOU skutečná. Neobsahují žádné texty recenzí. Jen pro test mock režimu.
+# ============================================================================
+source_name: "DEMO – smyšlená data"
+products:
+  "Skládací silikonová láhev":
+    description: "Skládací láhev na vodu ze silikonu, 500–750 ml."
+    facts: {retail_price_eur: 17.9, supplier_unit_cost_eur: 2.6, shipping_cost_eur: 2.1,
+            monthly_searches: 9000, competitor_count: 60, avg_rating: 4.3, review_count: 420,
+            regulatory_risk: medium, fragile: false, seasonal: true, weight_kg: 0.15}
+    notes: {regulatory_risk: "materiál ve styku s potravinami – nutné ověřit shodu (EU 10/2011)"}
+  "Magnetický držák telefonu do auta":
+    description: "Magnetický držák do mřížky ventilace."
+    facts: {retail_price_eur: 12.9, supplier_unit_cost_eur: 1.4, shipping_cost_eur: 1.6,
+            monthly_searches: 22000, competitor_count: 180, avg_rating: 4.0, review_count: 2100,
+            regulatory_risk: low, fragile: false, seasonal: false, weight_kg: 0.08}
+  "Bambusový stojan na notebook":
+    description: "Skládací stojan z bambusu, nastavitelný úhel."
+    facts: {retail_price_eur: 34.9, supplier_unit_cost_eur: 7.8, shipping_cost_eur: 4.9,
+            monthly_searches: 4800, competitor_count: 35, avg_rating: 4.5, review_count: 260,
+            regulatory_risk: low, fragile: false, seasonal: false, weight_kg: 1.1}
+  "Samočisticí kartáč pro psy":
+    description: "Kartáč s tlačítkem pro uvolnění vyčesané srsti."
+    facts: {retail_price_eur: 15.9, supplier_unit_cost_eur: 2.2, shipping_cost_eur: 1.9,
+            monthly_searches: 12000, competitor_count: 90, avg_rating: 4.4, review_count: 980,
+            regulatory_risk: low, fragile: false, seasonal: false, weight_kg: 0.2}
+  "Termohrnek s displejem teploty":
+    description: "Nerezový termohrnek s LED displejem teploty ve víčku."
+    facts: {retail_price_eur: 24.9, supplier_unit_cost_eur: 4.9, shipping_cost_eur: 2.8,
+            monthly_searches: 15000, competitor_count: 45, avg_rating: 4.1, review_count: 610,
+            regulatory_risk: medium, fragile: false, seasonal: true, weight_kg: 0.4}
+    notes: {regulatory_risk: "elektronika (baterie) + styk s potravinami – CE, RoHS, WEEE, baterie"}
+  "Organizér do kufru auta":
+    description: "Skládací organizér s přihrádkami."
+    facts: {retail_price_eur: 22.9, supplier_unit_cost_eur: 5.5, shipping_cost_eur: 4.2,
+            monthly_searches: 3500, competitor_count: 70, avg_rating: 4.2, review_count: 300,
+            regulatory_risk: low, fragile: false, seasonal: false, weight_kg: 1.3}
+  "Sada odporových gum":
+    description: "Sada 5 latexových odporových gum různé síly."
+    facts: {retail_price_eur: 14.9, supplier_unit_cost_eur: 1.9, shipping_cost_eur: 1.7,
+            monthly_searches: 18000, competitor_count: 150, avg_rating: 4.3, review_count: 3400,
+            regulatory_risk: low, fragile: false, seasonal: true, weight_kg: 0.3}
+  "LED lampička s klipem na čtení":
+    description: "Nabíjecí lampička s klipem."
+    facts: {retail_price_eur: 11.9, supplier_unit_cost_eur: 2.4, shipping_cost_eur: 1.6,
+            monthly_searches: 2500, competitor_count: 120, avg_rating: 3.9, review_count: 700,
+            regulatory_risk: medium, fragile: true, seasonal: false, weight_kg: 0.12}
+    notes: {regulatory_risk: "elektronika s baterií – CE, RoHS, WEEE, směrnice o bateriích"}
+  "Elektrický ohřívač na ruce":
+    description: "Nabíjecí ohřívač rukou / powerbanka."
+    facts: {retail_price_eur: 21.9, supplier_unit_cost_eur: 5.2, shipping_cost_eur: 2.4,
+            monthly_searches: 14000, competitor_count: 55, avg_rating: 4.0, review_count: 520,
+            regulatory_risk: high, fragile: false, seasonal: true, weight_kg: 0.25}
+    notes: {regulatory_risk: "Li-ion baterie – omezení přepravy, CE, bezpečnost výrobku (GPSR)"}

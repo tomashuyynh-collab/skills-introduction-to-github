@@ -1,0 +1,46 @@
+# Hlavní konfigurace AI Product Intelligence.
+# Cesty jsou relativní ke kořeni projektu (složka s pyproject.toml).
+
+# mock = žádná placená volání, používají se jen DEMO data.
+# live = skutečné zdroje (zatím neimplementováno – viz docs/ROADMAP.md).
+mode: mock
+
+# Pojistka proti nechtěným výdajům. Live režim se spustí jen když:
+#   1) allow_paid_api: true  a zároveň
+#   2) je nastavena proměnná prostředí APINTEL_CONFIRM_PAID=yes
+# Majitel chce být před každým placeným voláním upozorněn předem.
+allow_paid_api: false
+
+database_path: data/apintel.db
+reports_dir: reports
+demo_data_dir: data/demo
+
+# Limity nákladů na Claude API (USD). Při překročení se běh zastaví.
+budget_usd:
+  per_run: 1.00
+  per_day: 3.00
+  per_month: 30.00
+
+# Ceník (USD za 1 milion tokenů). Ověřit proti oficiálnímu ceníku před zapnutím live režimu.
+# Zdroj: https://platform.claude.com/docs/en/about-claude/pricing (stav 2026-12)
+pricing_usd_per_mtok:
+  claude-opus-5-6: {input: 4.00, output: 20.00}
+  claude-sonnet-5-6: {input: 2.00, output: 10.00}
+  claude-haiku-5-5: {input: 0.10, output: 0.50}
+# Cena za jedno webové vyhledávání – NEOVĚŘENO, doplnit z ceníku před live režimem.
+web_search_usd_per_call: null
+
+# Model a úsilí pro jednotlivé agenty (použije se až v live režimu).
+agents:
+  trend_hunter: {model: claude-opus-5-6, effort: low, max_signals: 25}
+  product_researcher: {model: claude-opus-5-6, effort: medium, max_candidates: 10}
+  customer_voice: {model: claude-opus-5-6, effort: low}
+  supplier_researcher: {model: claude-opus-5-6, effort: low}
+  report_generator: {model: null}  # report se skládá v kódu, bez LLM
+
+# Ekonomické předpoklady pro Profit Analyst (výpočet v kódu, výsledky jsou odhady).
+economics:
+  default_vat_rate: 0.21       # CZ základní sazba DPH; per-produkt lze přepsat
+  default_marketplace_fee_pct: 0.15
+  default_payment_fee_pct: 0.02
+  default_return_rate: 0.05

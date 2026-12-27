@@ -1,0 +1,11 @@
+# Povolené zdroje dat. Systém nesmí použít zdroj, který tu není a není enabled.
+sources:
+  demo:
+    enabled: true
+    type: mock
+    description: "Ukázková data z data/demo/ – vše označeno jako DEMO, nikdy nejde o skutečná měření."
+  claude_web_search:
+    enabled: false
+    type: claude_web_search
+    description: "Webové vyhledávání přes Claude API (výsledky s URL citacemi). Zatím neimplementováno."
+    allowed_domains: []   # např. ["trends.google.com", "ec.europa.eu"]; prázdné = nepovoleno

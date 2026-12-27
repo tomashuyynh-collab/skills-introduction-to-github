@@ -1,0 +1,19 @@
+# ============================================================================
+#  DEMO DATA – SMYŠLENÁ. Nejde o skutečná měření ani skutečné zdroje.
+#  Slouží jen k otestování systému v mock režimu.
+# ============================================================================
+source_name: "DEMO – smyšlená data"
+signals:
+  - {keyword: "Skládací silikonová láhev", category: "outdoor", signal_type: search_trend, strength: 0.72}
+  - {keyword: "Skládací silikonová láhev", category: "outdoor", signal_type: marketplace_bestseller, strength: 0.55}
+  - {keyword: "Magnetický držák telefonu do auta", category: "auto", signal_type: search_trend, strength: 0.48}
+  - {keyword: "Bambusový stojan na notebook", category: "kancelář", signal_type: social_mention, strength: 0.61}
+  - {keyword: "Bambusový stojan na notebook", category: "kancelář", signal_type: search_trend, strength: 0.44}
+  - {keyword: "Samočisticí kartáč pro psy", category: "mazlíčci", signal_type: marketplace_bestseller, strength: 0.66}
+  - {keyword: "Termohrnek s displejem teploty", category: "domácnost", signal_type: search_trend, strength: 0.81}
+  - {keyword: "Organizér do kufru auta", category: "auto", signal_type: search_trend, strength: 0.35}
+  - {keyword: "Sada odporových gum", category: "fitness", signal_type: social_mention, strength: 0.52}
+  - {keyword: "LED lampička s klipem na čtení", category: "domácnost", signal_type: search_trend, strength: 0.29}
+  - {keyword: "Elektrický ohřívač na ruce", category: "outdoor", signal_type: search_trend, strength: 0.77}
+  # záměrně bez produktových dat -> ukázka chování při chybějících údajích
+  - {keyword: "Chytrý květináč se senzorem", category: "domácnost", signal_type: social_mention, strength: 0.58}
